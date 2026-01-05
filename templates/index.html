@@ -1,1 +1,71 @@
-<h1>Welcome to the home page</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FWI Predictor</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #1d2671, #c33764);
+            color: white;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 700px;
+            padding: 40px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 32px;
+            background: #ff9800;
+            color: black;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        a:hover {
+            background: #ffa726;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔥 Fire Weather Index Prediction</h1>
+        <p>
+            This application predicts the <strong>Fire Weather Index (FWI)</strong>
+            using meteorological inputs and a machine learning model.
+        </p>
+        <p>
+            Built using Python, Flask, and Ridge Regression.
+        </p>
+
+        <a href="{{ url_for('predict_datapoint') }}">Start Prediction</a>
+    </div>
+
+</body>
+</html>
